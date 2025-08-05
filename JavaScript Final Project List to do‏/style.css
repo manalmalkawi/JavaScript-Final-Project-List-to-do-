@@ -1,0 +1,66 @@
+.container{
+    width: 100%;
+    background: beige;
+    padding: 10px;
+}
+.todo{
+    width: 100%;
+    max-width: 540px;
+    margin: 100px auto 20px;
+    padding: 40px 30px 70px;
+    border-radius: 10px;
+}
+.todo h3{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.todo h3 img{
+    width: 20px;
+    margin-left: 15px;
+    display: flex;
+}
+.inp{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: burlywood;
+    border-radius: 15px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+input{
+    padding: 10px;
+}
+button{
+    background-color: chocolate;
+    color: aliceblue;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+}
+ul li{
+    list-style: none;
+    font-size: 17px;
+    padding: 12px 8px 12px 45px;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li.checked{
+    color: darkred;
+    text-decoration: line-through;
+}
+ul li span{
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    text-align: center;
+    color: darkred;
+}
+ul li x:hover{
+    background-color: darkgray;
+}

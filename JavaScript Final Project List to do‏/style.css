@@ -1,45 +1,63 @@
-.container{
-    width: 100%;
+.container {
+    width: 90%;
+    max-width: 600px;
     background: beige;
     padding: 10px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
-.todo{
+
+.todo {
     width: 100%;
     max-width: 540px;
-    margin: 100px auto 20px;
+    margin: 50px auto;
     padding: 40px 30px 70px;
     border-radius: 10px;
+    display: flex;
+    flex-direction: column;
 }
-.todo h3{
+
+.todo h3 {
     display: flex;
     align-items: center;
     margin-bottom: 20px;
 }
-.todo h3 img{
+
+.todo h3 img {
     width: 20px;
     margin-left: 15px;
-    display: flex;
 }
-.inp{
+
+.inp {
     display: flex;
     align-items: center;
-    justify-content: space-around;
+    justify-content: space-between;
     background-color: burlywood;
     border-radius: 15px;
-    padding-left: 20px;
-    margin-bottom: 20px;
-}
-input{
     padding: 10px;
+    width: 100%;
+    gap: 10px;
+    flex-wrap: wrap;
 }
-button{
+
+input {
+    flex: 1;
+    padding: 10px;
+    min-width: 150px;
+}
+
+button {
     background-color: chocolate;
     color: aliceblue;
     border-radius: 30px;
     cursor: pointer;
     font-size: 14px;
+    padding: 8px 15px;
 }
-ul li{
+
+ul li {
     list-style: none;
     font-size: 17px;
     padding: 12px 8px 12px 45px;
@@ -47,11 +65,12 @@ ul li{
     position: relative;
 }
 
-ul li.checked{
+ul li.checked {
     color: darkred;
     text-decoration: line-through;
 }
-ul li span{
+
+ul li span {
     position: absolute;
     right: 0;
     top: 5px;
@@ -61,6 +80,23 @@ ul li span{
     text-align: center;
     color: darkred;
 }
-ul li x:hover{
+
+ul li span:hover {
     background-color: darkgray;
+}
+
+@media (max-width: 600px) {
+    .todo {
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .inp {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    button {
+        width: 100%;
+    }
 }
